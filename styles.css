@@ -90,6 +90,27 @@ body {
   outline-offset: 4px;
 }
 
+.login-page main {
+  display: grid;
+  min-height: calc(100vh - 48px);
+  place-items: center;
+}
+
+.login-page .password-field {
+  display: grid;
+  width: min(100%, 420px);
+  gap: 8px;
+  padding: 24px;
+  background: #ecba82;
+  font-size: 16px;
+}
+
+.login-page input {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+}
+
 .wishlist-list {
   width: min(100%, 900px);
   margin: 0 auto;
@@ -151,6 +172,10 @@ body {
 
 .wishlist-row.row-6 {
   background: #fa9a9a;
+}
+
+.wishlist-group--row-6 {
+  --group-row-background: #fa9a9a;
 }
 
 .wishlist-row.row-7 {
