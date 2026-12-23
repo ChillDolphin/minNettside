@@ -257,7 +257,26 @@ body {
 
   .wishlist-row,
   .wishlist-row > :last-child {
-    height: 48px;
+    height: auto;
+    min-height: 48px;
+  }
+
+  .wishlist-row {
+    font-size: clamp(14px, 3.2vw, 22px);
+    line-height: 1.1;
+  }
+
+  .wishlist-row > * {
+    overflow-wrap: anywhere;
+    padding: 4px 8px;
+  }
+
+  .wishlist-row > :last-child {
+    padding: 4px 8px;
+  }
+
+  .disclosure-indicator::after {
+    font-size: 1em;
   }
 
   html {
@@ -269,8 +288,13 @@ body {
   html {
     font-size: 100%;
   }
+
   .wishlist-row,
   .wishlist-row > :last-child {
-    height: 24px;
+    min-height: 32px;
+  }
+
+  .wishlist-row {
+    font-size: clamp(11px, 3.2vw, 14px);
   }
 }
