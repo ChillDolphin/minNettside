@@ -143,55 +143,43 @@ body {
 }
 
 .wishlist-row.row-1 {
-  background: #fb3640;
-}
-
-.wishlist-row.row-2 {
-  background: #fb4a52;
-}
-
-.wishlist-row.row-3 {
   background: #fb5e64;
 }
 
-.wishlist-group--row-3 {
-  --group-row-background: #fb5e64;
-}
-
-.wishlist-row.row-4 {
+.wishlist-row.row-2 {
   background: #fa7276;
 }
 
-.wishlist-group--row-4 {
-  --group-row-background: #fa7276;
-}
-
-.wishlist-row.row-5 {
+.wishlist-row.row-3 {
   background: #fa8688;
 }
 
-.wishlist-row.row-6 {
+.wishlist-group--row-1 {
+  --group-row-background: #fb5e64;
+}
+
+.wishlist-group--row-2 {
+  --group-row-background: #fa7276;
+}
+
+.wishlist-row.row-4 {
   background: #fa9a9a;
 }
 
-.wishlist-group--row-6 {
+.wishlist-group--row-4 {
   --group-row-background: #fa9a9a;
 }
 
-.wishlist-row.row-7 {
+.wishlist-row.row-5 {
   background: #faaeab;
 }
 
-.wishlist-row.row-8 {
+.wishlist-row.row-6 {
   background: #f9c2bd;
 }
 
-.wishlist-row.row-9 {
+.wishlist-row.row-7 {
   background: #f9d6cf;
-}
-
-.wishlist-row.row-10 {
-  background: #f9eae1;
 }
 
 .wishlist-group > summary.wishlist-row,
@@ -214,10 +202,6 @@ body {
   font-size: 1.25rem;
   text-align: center;
   width: 100%;
-}
-
-.disclosure-indicator--minus::after {
-  content: "−";
 }
 
 .wishlist-group[open] .disclosure-indicator::after {
